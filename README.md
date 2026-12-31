@@ -1,5 +1,7 @@
 # RAG-Powered AI Duplicate Bug Detector
 
+[![Tests](https://github.com/tahreemfatimaTF/RAG-Powered-AI-Duplicate-Bug-Detector/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/tahreemfatimaTF/RAG-Powered-AI-Duplicate-Bug-Detector/actions/workflows/tests.yml)
+
 Finds bug reports that describe a problem you already have on file. It searches
 your existing bugs, passes the closest ones to a local LLM, and shows which are
 duplicates and why. Everything runs on your machine with no paid APIs.
@@ -33,6 +35,9 @@ python evaluate.py    # scores the live model, rewrites results/
 ```
 
 `--server.address localhost` keeps the dashboard reachable only from your own computer.
+
+GitHub Actions runs the offline tests on every push and pull request. The live AI
+evaluation needs Ollama, so it is run by hand with `evaluate.py`.
 
 ## Use your own bugs
 
