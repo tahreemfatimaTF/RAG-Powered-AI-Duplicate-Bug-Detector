@@ -27,10 +27,12 @@ pip install -r requirements.txt
 ## Run
 
 ```
-python -m streamlit run app.py  # dashboard at http://localhost:8501
-python -m pytest                # offline tests, no Ollama needed
-python evaluate.py              # scores the live model, rewrites results/
+python -m streamlit run app.py --server.address localhost  # dashboard at http://localhost:8501
+python -m pytest      # offline tests, no Ollama needed
+python evaluate.py    # scores the live model, rewrites results/
 ```
+
+`--server.address localhost` keeps the dashboard reachable only from your own computer.
 
 ## Use your own bugs
 
@@ -68,15 +70,12 @@ One run on 2026-12-31 with `gemma3:4b` on a CPU-only Windows PC, 16 synthetic la
 Raw output is in `results/`: `metrics.json`, `case_results.csv`, `ai_reasoning.csv`,
 `evaluation_log.txt` and the two `unit_tests_*.txt` files.
 
-## EQAL review criteria
+## Features
 
-| Criterion | What the project provides |
-|---|---|
-| Efficiency | Retrieval and total time recorded for every check |
-| Quality | Accuracy, precision and recall against labeled positive and negative cases |
-| Automation | Batch comparison of a whole CSV, with CSV and JSON reports |
-| Leverage | Reusable `detector` package, works with any bug CSV |
-| Strategic bonus | RAG: the LLM judges only bugs retrieved from the index |
+- Checks one bug or a whole CSV, with CSV and JSON reports.
+- Records retrieval and total time for every check.
+- Measures accuracy, precision and recall against labeled duplicates and non-duplicates.
+- Reusable `detector` package that works with any bug CSV.
 
 ## Limitations
 
