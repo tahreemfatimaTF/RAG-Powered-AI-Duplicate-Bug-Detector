@@ -1,6 +1,6 @@
 # Demo script (about 3 minutes)
 
-Before you start: run `python -m streamlit run app.py` and check one bug, so the model is already loaded.
+Before you start: run `python -m streamlit run app.py --server.address localhost` and check one bug, so the model is already loaded.
 
 1. **Problem (20 s).** "Testers log the same bug in different words, and someone has to compare them by hand."
 2. **Database (20 s).** Open *Bug database*. "These 24 synthetic bugs are indexed. You can upload your own CSV."
