@@ -1,0 +1,25 @@
+bug_id,title,description,component,severity,status
+BUG-001,Login fails with valid credentials,"Entering a correct email and password on the sign in page returns 'Invalid credentials'. Started after the latest release.",Authentication,Critical,Open
+BUG-002,Password reset email never arrives,"User requests a forgotten password link but no email is delivered, spam folder also empty.",Authentication,High,Open
+BUG-003,Session expires after two minutes,"User is logged out automatically after about two minutes of inactivity instead of thirty.",Authentication,High,Open
+BUG-004,Checkout button unresponsive on mobile Safari,"Tapping Place Order on iPhone Safari does nothing. No network request is sent.",Checkout,Critical,Open
+BUG-005,Card charged twice for a single order,"Double clicking Pay creates two payment transactions for the same order.",Payments,Critical,Open
+BUG-006,Discount code not applied to cart total,"A valid promo coupon is accepted but the cart total stays at full price.",Checkout,High,Open
+BUG-007,Search returns no results for accented characters,"Searching for 'café' shows an empty list although matching products exist.",Search,Medium,Open
+BUG-008,Search page slow with many filters,"Selecting more than five filters makes search results take over 20 seconds to load.",Search,Medium,Open
+BUG-009,CSV export missing last row,"The exported report file always omits the final record of the table.",Reports,High,Open
+BUG-010,Report chart shows wrong month labels,"Monthly sales chart labels are shifted by one so January data appears under February.",Reports,Medium,Open
+BUG-011,Profile photo upload fails for large images,"Uploading an avatar larger than 5 MB shows a spinner forever with no error message.",Profile,Medium,Open
+BUG-012,Phone number field accepts letters,"The profile form saves alphabetic characters in the phone number field without validation.",Profile,Low,Open
+BUG-013,Push notifications delivered twice,"Android users receive every push notification two times.",Notifications,Medium,Open
+BUG-014,Unsubscribe link returns 404,"Clicking unsubscribe in the marketing email opens a page not found error.",Notifications,High,Open
+BUG-015,Dark mode text unreadable in settings,"With dark theme enabled the settings labels are black on a dark grey background.",UI,Medium,Open
+BUG-016,App crashes on rotate while playing video,"Rotating the device from portrait to landscape during video playback closes the app.",Media,Critical,Open
+BUG-017,Order history displays wrong timezone,"Order timestamps are displayed in UTC rather than the user's local time.",Orders,Medium,Open
+BUG-018,Cancelled order still shipped,"An order cancelled before dispatch keeps status Processing and is shipped to the customer.",Orders,Critical,Open
+BUG-019,Inventory count becomes negative,"Two customers buying the last item at the same moment pushes stock to -1.",Inventory,High,Open
+BUG-020,API returns 500 for empty request body,"POST /orders with an empty JSON body produces an internal server error rather than 400.",API,Medium,Open
+BUG-021,Refund amount excludes tax,"Refunding a full order returns only the item price and leaves out the sales tax.",Payments,High,Open
+BUG-022,Two factor code rejected,"The six digit authenticator code is always reported as expired even when entered immediately.",Authentication,Critical,Open
+BUG-023,Address autocomplete overwrites apartment number,"Choosing a suggested address clears the flat or apartment line already typed.",Checkout,Low,Open
+BUG-024,PDF invoice has blank pages,"Downloaded invoice PDF includes two empty pages at the end.",Reports,Low,Open

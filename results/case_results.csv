@@ -1,0 +1,17 @@
+case_id,scenario,expected,retrieved,predicted,baseline,passed,retrieval_ms,total_s
+POS-01,positive - paraphrase,BUG-001,BUG-001; BUG-002; BUG-014,BUG-001,BUG-001,True,7.68,25.08
+POS-02,positive - paraphrase,BUG-002,BUG-002; BUG-001; BUG-014,BUG-002,BUG-002,True,5.14,26.9
+POS-03,positive - paraphrase,BUG-005,BUG-005; BUG-018; BUG-013,BUG-005,BUG-005,True,4.45,21.62
+POS-04,positive - paraphrase,BUG-006,BUG-006; BUG-022; BUG-021,BUG-006,BUG-006,True,3.76,25.5
+POS-05,positive - paraphrase,BUG-009,BUG-009; BUG-024; BUG-010,BUG-009,BUG-009,True,3.19,35.35
+POS-06,positive - paraphrase,BUG-016,BUG-016; BUG-012; BUG-007,BUG-016,BUG-016,True,10.45,25.15
+POS-07,positive - low word overlap,BUG-019,BUG-019; BUG-009; BUG-007,BUG-019,,True,3.51,24.44
+POS-08,positive - low word overlap,BUG-003,BUG-003; BUG-006; BUG-022,BUG-003,BUG-003,True,4.64,24.31
+NEG-01,negative - same component,,BUG-012; BUG-002; BUG-001,,,True,4.53,26.64
+NEG-02,negative - same component,,BUG-005; BUG-011; BUG-022,,,True,8.56,29.33
+NEG-03,negative - same component,,BUG-007; BUG-008; BUG-023,,,True,5.68,29.05
+NEG-04,negative - near miss,,BUG-009; BUG-010; BUG-017,,BUG-009,True,6.57,25.34
+NEG-05,negative - near miss,,BUG-011; BUG-012; BUG-010,,BUG-011,True,6.01,25.71
+NEG-06,negative - unrelated,,BUG-008; BUG-004; BUG-011,,,True,7.09,24.38
+NEG-07,negative - unrelated,,BUG-008; BUG-001; BUG-014,,,True,4.75,30.67
+NEG-08,negative - same component,,BUG-017; BUG-005; BUG-018,,BUG-017,True,8.82,28.48

@@ -1,0 +1,17 @@
+case_id,title,description,component,expected_duplicate_of,scenario
+POS-01,Cannot sign in with correct password,"Sign in page says invalid credentials although my email and password are right.",Authentication,BUG-001,positive - paraphrase
+POS-02,Forgot password mail not received,"I asked for a reset link and nothing came to my inbox or spam.",Authentication,BUG-002,positive - paraphrase
+POS-03,Customer billed two times,"Clicking the pay button quickly twice makes two charges for one order.",Payments,BUG-005,positive - paraphrase
+POS-04,Coupon has no effect on price,"Promo code is accepted yet the basket total does not go down.",Checkout,BUG-006,positive - paraphrase
+POS-05,Final record absent from downloaded report,"When I export the table to CSV the last line is not in the file.",Reports,BUG-009,positive - paraphrase
+POS-06,Video player closes app when turning phone,"Watching a video and switching to landscape makes the application crash.",Media,BUG-016,positive - paraphrase
+POS-07,Overselling the last unit,"When two shoppers purchase the only remaining product simultaneously the stock goes below zero.",Inventory,BUG-019,positive - low word overlap
+POS-08,Kicked out of my account too quickly,"I step away for a couple of minutes and have to authenticate again.",Authentication,BUG-003,positive - low word overlap
+NEG-01,Password field does not mask characters,"Typed password is visible as plain text on the sign in page.",Authentication,,negative - same component
+NEG-02,Expired card error message is misspelled,"The payment page shows 'Card has expried' when an old card is used.",Payments,,negative - same component
+NEG-03,Search suggestions show deleted products,"Autocomplete in the search box lists items removed from the catalogue.",Search,,negative - same component
+NEG-04,CSV export uses wrong delimiter,"The exported report file is separated by semicolons rather than commas.",Reports,,negative - near miss
+NEG-05,Profile photo appears upside down,"After uploading an avatar from a phone the image is rotated by 180 degrees.",Profile,,negative - near miss
+NEG-06,Map does not load on store locator,"The store locator page shows a grey box where the map should be.",Stores,,negative - unrelated
+NEG-07,Language selector resets to English,"Changing language to French reverts to English after page refresh.",Localization,,negative - unrelated
+NEG-08,Order history cannot be sorted,"Clicking the date column header in order history does not change the ordering.",Orders,,negative - same component

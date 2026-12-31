@@ -1,0 +1,52 @@
+PASS POS-01 expected=BUG-001 got=['BUG-001'] 25.08s
+PASS POS-02 expected=BUG-002 got=['BUG-002'] 26.9s
+PASS POS-03 expected=BUG-005 got=['BUG-005'] 21.62s
+PASS POS-04 expected=BUG-006 got=['BUG-006'] 25.5s
+PASS POS-05 expected=BUG-009 got=['BUG-009'] 35.35s
+PASS POS-06 expected=BUG-016 got=['BUG-016'] 25.15s
+PASS POS-07 expected=BUG-019 got=['BUG-019'] 24.44s
+PASS POS-08 expected=BUG-003 got=['BUG-003'] 24.31s
+PASS NEG-01 expected=none got=none 26.64s
+PASS NEG-02 expected=none got=none 29.33s
+PASS NEG-03 expected=none got=none 29.05s
+PASS NEG-04 expected=none got=none 25.34s
+PASS NEG-05 expected=none got=none 25.71s
+PASS NEG-06 expected=none got=none 24.38s
+PASS NEG-07 expected=none got=none 30.67s
+PASS NEG-08 expected=none got=none 28.48s
+{
+  "run_at": "2026-12-31T12:27:59",
+  "model": "gemma3:4b",
+  "machine": "Windows AMD64",
+  "top_k": 3,
+  "rag": {
+    "cases": 16,
+    "exact_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 8,
+    "fp_ids": 0,
+    "fn": 0,
+    "tn": 8
+  },
+  "similarity_only_baseline": {
+    "cases": 16,
+    "exact_accuracy": 0.75,
+    "precision": 0.7,
+    "recall": 0.875,
+    "f1": 0.7778,
+    "tp": 7,
+    "fp_ids": 3,
+    "fn": 1,
+    "tn": 5
+  },
+  "retrieval_recall_at_k": 1.0,
+  "timing": {
+    "mean_s": 26.75,
+    "median_s": 25.6,
+    "max_s": 35.35,
+    "total_s": 427.95,
+    "mean_retrieval_ms": 5.93
+  }
+}
